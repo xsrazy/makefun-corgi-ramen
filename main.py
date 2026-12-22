@@ -1,7 +1,7 @@
 """Upside-Down Ramen Mission.
 
 Entry for the make.fun bounty "Corgi Astronaut Slurping Ramen in Zero
-Gravity". Writes the finished artwork to the output directory.
+Gravity". Writes the finished artwork (entry.png) to the output directory.
 """
 
 import base64
